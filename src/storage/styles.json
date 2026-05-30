@@ -1,0 +1,1356 @@
+{
+  "8/16 Beat 1": [
+    {
+      "no": 1,
+      "name": "Soft Beat",
+      "msb": 32,
+      "lsb": 0,
+      "program": 1
+    },
+    {
+      "no": 2,
+      "name": "Pop Beat",
+      "msb": 32,
+      "lsb": 0,
+      "program": 2
+    },
+    {
+      "no": 3,
+      "name": "Stndrd8Beat",
+      "msb": 32,
+      "lsb": 0,
+      "program": 3
+    },
+    {
+      "no": 4,
+      "name": "Unplug8Bt 1",
+      "msb": 32,
+      "lsb": 0,
+      "program": 4
+    },
+    {
+      "no": 5,
+      "name": "Love 8 Beat",
+      "msb": 32,
+      "lsb": 0,
+      "program": 5
+    },
+    {
+      "no": 6,
+      "name": "Half Beat",
+      "msb": 32,
+      "lsb": 0,
+      "program": 6
+    },
+    {
+      "no": 7,
+      "name": "UK 8 Beat",
+      "msb": 32,
+      "lsb": 0,
+      "program": 7
+    },
+    {
+      "no": 8,
+      "name": "8BeatGroove",
+      "msb": 32,
+      "lsb": 0,
+      "program": 8
+    },
+    {
+      "no": 9,
+      "name": "UK RnB",
+      "msb": 32,
+      "lsb": 0,
+      "program": 9
+    },
+    {
+      "no": 10,
+      "name": "PopBallad 1",
+      "msb": 32,
+      "lsb": 0,
+      "program": 10
+    },
+    {
+      "no": 11,
+      "name": "HipHop Beat",
+      "msb": 32,
+      "lsb": 0,
+      "program": 11
+    },
+    {
+      "no": 12,
+      "name": "LightRock 1",
+      "msb": 32,
+      "lsb": 0,
+      "program": 12
+    },
+    {
+      "no": 13,
+      "name": "LightRock 2",
+      "msb": 32,
+      "lsb": 0,
+      "program": 13
+    },
+    {
+      "no": 14,
+      "name": "Miami Beat",
+      "msb": 32,
+      "lsb": 0,
+      "program": 14
+    },
+    {
+      "no": 15,
+      "name": "ClassicBeat",
+      "msb": 32,
+      "lsb": 0,
+      "program": 15
+    },
+    {
+      "no": 16,
+      "name": "Unplug8Bt 2",
+      "msb": 32,
+      "lsb": 0,
+      "program": 16
+    }
+  ],
+  "8/16 Beat2": [
+    {
+      "no": 17,
+      "name": "Guitar Bld1",
+      "msb": 32,
+      "lsb": 1,
+      "program": 1
+    },
+    {
+      "no": 18,
+      "name": "Guitar Bld2",
+      "msb": 32,
+      "lsb": 1,
+      "program": 2
+    },
+    {
+      "no": 19,
+      "name": "8Bt Analog 1",
+      "msb": 32,
+      "lsb": 1,
+      "program": 3
+    },
+    {
+      "no": 20,
+      "name": "Analogyst",
+      "msb": 32,
+      "lsb": 1,
+      "program": 4
+    },
+    {
+      "no": 21,
+      "name": "8Bt Analog2",
+      "msb": 32,
+      "lsb": 1,
+      "program": 5
+    },
+    {
+      "no": 22,
+      "name": "Trendy Beat",
+      "msb": 32,
+      "lsb": 1,
+      "program": 6
+    },
+    {
+      "no": 23,
+      "name": "Slow Ballad",
+      "msb": 32,
+      "lsb": 1,
+      "program": 7
+    },
+    {
+      "no": 24,
+      "name": "6Strings Bt",
+      "msb": 32,
+      "lsb": 1,
+      "program": 8
+    },
+    {
+      "no": 25,
+      "name": "Std16Beat 1",
+      "msb": 32,
+      "lsb": 1,
+      "program": 9
+    },
+    {
+      "no": 26,
+      "name": "Std16Beat 2",
+      "msb": 32,
+      "lsb": 1,
+      "program": 10
+    },
+    {
+      "no": 27,
+      "name": "Unpl.16Beat",
+      "msb": 32,
+      "lsb": 1,
+      "program": 11
+    },
+    {
+      "no": 28,
+      "name": "Pop 16Beat1",
+      "msb": 32,
+      "lsb": 1,
+      "program": 12
+    },
+    {
+      "no": 29,
+      "name": "Pop 16Beat2",
+      "msb": 32,
+      "lsb": 1,
+      "program": 13
+    },
+    {
+      "no": 30,
+      "name": "Cinema Bld",
+      "msb": 32,
+      "lsb": 1,
+      "program": 14
+    },
+    {
+      "no": 31,
+      "name": "Windy Beat",
+      "msb": 32,
+      "lsb": 1,
+      "program": 15
+    },
+    {
+      "no": 32,
+      "name": "Home Beat",
+      "msb": 32,
+      "lsb": 1,
+      "program": 16
+    }
+  ],
+  "Ballad": [
+    {
+      "no": 33,
+      "name": "Groove Bld",
+      "msb": 32,
+      "lsb": 2,
+      "program": 1
+    },
+    {
+      "no": 34,
+      "name": "Diva",
+      "msb": 32,
+      "lsb": 2,
+      "program": 2
+    },
+    {
+      "no": 35,
+      "name": "Rock Ballad",
+      "msb": 32,
+      "lsb": 2,
+      "program": 3
+    },
+    {
+      "no": 36,
+      "name": "Folk Ballad",
+      "msb": 32,
+      "lsb": 2,
+      "program": 4
+    },
+    {
+      "no": 37,
+      "name": "PopBallad 2",
+      "msb": 32,
+      "lsb": 2,
+      "program": 5
+    },
+    {
+      "no": 38,
+      "name": "HalfTimeBld",
+      "msb": 32,
+      "lsb": 2,
+      "program": 6
+    },
+    {
+      "no": 39,
+      "name": "Country Bld",
+      "msb": 32,
+      "lsb": 2,
+      "program": 7
+    },
+    {
+      "no": 40,
+      "name": "4/4 Ballad",
+      "msb": 32,
+      "lsb": 2,
+      "program": 8
+    },
+    {
+      "no": 41,
+      "name": "Love Ballad",
+      "msb": 32,
+      "lsb": 2,
+      "program": 9
+    },
+    {
+      "no": 42,
+      "name": "NaturalBeat",
+      "msb": 32,
+      "lsb": 2,
+      "program": 10
+    },
+    {
+      "no": 43,
+      "name": "Celtic Bld",
+      "msb": 32,
+      "lsb": 2,
+      "program": 11
+    },
+    {
+      "no": 44,
+      "name": "16BtAnalog1",
+      "msb": 32,
+      "lsb": 2,
+      "program": 12
+    },
+    {
+      "no": 45,
+      "name": "Color Beat",
+      "msb": 32,
+      "lsb": 2,
+      "program": 13
+    },
+    {
+      "no": 46,
+      "name": "PopBallad 3",
+      "msb": 32,
+      "lsb": 2,
+      "program": 14
+    },
+    {
+      "no": 47,
+      "name": "8Bt Analog3",
+      "msb": 32,
+      "lsb": 2,
+      "program": 15
+    },
+    {
+      "no": 48,
+      "name": "16BtAnalog2",
+      "msb": 32,
+      "lsb": 2,
+      "program": 16
+    }
+  ],
+  "Ballroom": [
+    {
+      "no": 49,
+      "name": "Slow Pop",
+      "msb": 32,
+      "lsb": 3,
+      "program": 1
+    },
+    {
+      "no": 50,
+      "name": "Slow Rock 1",
+      "msb": 32,
+      "lsb": 3,
+      "program": 2
+    },
+    {
+      "no": 51,
+      "name": "Slow Rock 2",
+      "msb": 32,
+      "lsb": 3,
+      "program": 3
+    },
+    {
+      "no": 52,
+      "name": "Unpl.SlRock",
+      "msb": 32,
+      "lsb": 3,
+      "program": 4
+    },
+    {
+      "no": 53,
+      "name": "BigBnd Fox1",
+      "msb": 32,
+      "lsb": 3,
+      "program": 5
+    },
+    {
+      "no": 54,
+      "name": "Slow Waltz1",
+      "msb": 32,
+      "lsb": 3,
+      "program": 6
+    },
+    {
+      "no": 55,
+      "name": "Slow Waltz2",
+      "msb": 32,
+      "lsb": 3,
+      "program": 7
+    },
+    {
+      "no": 56,
+      "name": "Foxtrot 1",
+      "msb": 32,
+      "lsb": 3,
+      "program": 8
+    },
+    {
+      "no": 57,
+      "name": "BigBnd Fox2",
+      "msb": 32,
+      "lsb": 3,
+      "program": 9
+    },
+    {
+      "no": 58,
+      "name": "Slow Fox",
+      "msb": 32,
+      "lsb": 3,
+      "program": 10
+    },
+    {
+      "no": 59,
+      "name": "Foxtrot 2",
+      "msb": 32,
+      "lsb": 3,
+      "program": 11
+    },
+    {
+      "no": 60,
+      "name": "Operetta",
+      "msb": 32,
+      "lsb": 3,
+      "program": 12
+    },
+    {
+      "no": 61,
+      "name": "BigBnd Fox3",
+      "msb": 32,
+      "lsb": 3,
+      "program": 13
+    },
+    {
+      "no": 62,
+      "name": "Charleston",
+      "msb": 32,
+      "lsb": 3,
+      "program": 14
+    },
+    {
+      "no": 63,
+      "name": "Quick Step",
+      "msb": 32,
+      "lsb": 3,
+      "program": 15
+    },
+    {
+      "no": 64,
+      "name": "New Jive",
+      "msb": 32,
+      "lsb": 3,
+      "program": 16
+    }
+  ],
+  "Dance": [
+    {
+      "no": 65,
+      "name": "HouseGarage",
+      "msb": 32,
+      "lsb": 4,
+      "program": 1
+    },
+    {
+      "no": 66,
+      "name": "House",
+      "msb": 32,
+      "lsb": 4,
+      "program": 2
+    },
+    {
+      "no": 67,
+      "name": "Dream",
+      "msb": 32,
+      "lsb": 4,
+      "program": 3
+    },
+    {
+      "no": 68,
+      "name": "Techno",
+      "msb": 32,
+      "lsb": 4,
+      "program": 4
+    },
+    {
+      "no": 69,
+      "name": "Underground",
+      "msb": 32,
+      "lsb": 4,
+      "program": 5
+    },
+    {
+      "no": 70,
+      "name": "Progressive",
+      "msb": 32,
+      "lsb": 4,
+      "program": 6
+    },
+    {
+      "no": 71,
+      "name": "Jungle",
+      "msb": 32,
+      "lsb": 4,
+      "program": 7
+    },
+    {
+      "no": 72,
+      "name": "Rap",
+      "msb": 32,
+      "lsb": 4,
+      "program": 8
+    },
+    {
+      "no": 73,
+      "name": "Hip Hop",
+      "msb": 32,
+      "lsb": 4,
+      "program": 9
+    },
+    {
+      "no": 74,
+      "name": "Disco 70",
+      "msb": 32,
+      "lsb": 4,
+      "program": 10
+    },
+    {
+      "no": 75,
+      "name": "80\u2019s Dance",
+      "msb": 32,
+      "lsb": 4,
+      "program": 11
+    },
+    {
+      "no": 76,
+      "name": "Love Disco",
+      "msb": 32,
+      "lsb": 4,
+      "program": 12
+    },
+    {
+      "no": 77,
+      "name": "Disco Party",
+      "msb": 32,
+      "lsb": 4,
+      "program": 13
+    },
+    {
+      "no": 78,
+      "name": "Disco Funky",
+      "msb": 32,
+      "lsb": 4,
+      "program": 14
+    },
+    {
+      "no": 79,
+      "name": "Disco Gully",
+      "msb": 32,
+      "lsb": 4,
+      "program": 15
+    },
+    {
+      "no": 80,
+      "name": "Twist",
+      "msb": 32,
+      "lsb": 4,
+      "program": 16
+    }
+  ],
+  "Rock": [
+    {
+      "no": 81,
+      "name": "Open Rock 1",
+      "msb": 32,
+      "lsb": 5,
+      "program": 1
+    },
+    {
+      "no": 82,
+      "name": "Open Rock 2",
+      "msb": 32,
+      "lsb": 5,
+      "program": 2
+    },
+    {
+      "no": 83,
+      "name": "Pop Rock",
+      "msb": 32,
+      "lsb": 5,
+      "program": 3
+    },
+    {
+      "no": 84,
+      "name": "Fire Rock",
+      "msb": 32,
+      "lsb": 5,
+      "program": 4
+    },
+    {
+      "no": 85,
+      "name": "Hard Rock",
+      "msb": 32,
+      "lsb": 5,
+      "program": 5
+    },
+    {
+      "no": 86,
+      "name": "Heavy Rock",
+      "msb": 32,
+      "lsb": 5,
+      "program": 6
+    },
+    {
+      "no": 87,
+      "name": "RockShuffle",
+      "msb": 32,
+      "lsb": 5,
+      "program": 7
+    },
+    {
+      "no": 88,
+      "name": "Rock Ballad",
+      "msb": 32,
+      "lsb": 5,
+      "program": 8
+    },
+    {
+      "no": 89,
+      "name": "Half Time",
+      "msb": 32,
+      "lsb": 5,
+      "program": 9
+    },
+    {
+      "no": 90,
+      "name": "Rock 6/8",
+      "msb": 32,
+      "lsb": 5,
+      "program": 10
+    },
+    {
+      "no": 91,
+      "name": "Abbey Road",
+      "msb": 32,
+      "lsb": 5,
+      "program": 11
+    },
+    {
+      "no": 92,
+      "name": "Surf Rock",
+      "msb": 32,
+      "lsb": 5,
+      "program": 12
+    },
+    {
+      "no": 93,
+      "name": "Pop Shuffle",
+      "msb": 32,
+      "lsb": 5,
+      "program": 13
+    },
+    {
+      "no": 94,
+      "name": "BluesShuffl",
+      "msb": 32,
+      "lsb": 5,
+      "program": 14
+    },
+    {
+      "no": 95,
+      "name": "60\u2019s Rock",
+      "msb": 32,
+      "lsb": 5,
+      "program": 15
+    },
+    {
+      "no": 96,
+      "name": "Rock & Roll",
+      "msb": 32,
+      "lsb": 5,
+      "program": 16
+    }
+  ],
+  "Soul & Funk": [
+    {
+      "no": 97,
+      "name": "Rubber Funk",
+      "msb": 32,
+      "lsb": 6,
+      "program": 1
+    },
+    {
+      "no": 98,
+      "name": "Groove Funk",
+      "msb": 32,
+      "lsb": 6,
+      "program": 2
+    },
+    {
+      "no": 99,
+      "name": "Acid Jazz",
+      "msb": 32,
+      "lsb": 6,
+      "program": 3
+    },
+    {
+      "no": 100,
+      "name": "Double Beat",
+      "msb": 32,
+      "lsb": 6,
+      "program": 4
+    },
+    {
+      "no": 101,
+      "name": "Groove",
+      "msb": 32,
+      "lsb": 6,
+      "program": 5
+    },
+    {
+      "no": 102,
+      "name": "Jazz Funk",
+      "msb": 32,
+      "lsb": 6,
+      "program": 6
+    },
+    {
+      "no": 103,
+      "name": "Al Swing",
+      "msb": 32,
+      "lsb": 6,
+      "program": 7
+    },
+    {
+      "no": 104,
+      "name": "HipHop Funk",
+      "msb": 32,
+      "lsb": 6,
+      "program": 8
+    },
+    {
+      "no": 105,
+      "name": "HipHop Soul",
+      "msb": 32,
+      "lsb": 6,
+      "program": 9
+    },
+    {
+      "no": 106,
+      "name": "MotownShufl",
+      "msb": 32,
+      "lsb": 6,
+      "program": 10
+    },
+    {
+      "no": 107,
+      "name": "PopBallad 4",
+      "msb": 32,
+      "lsb": 6,
+      "program": 11
+    },
+    {
+      "no": 108,
+      "name": "RhythmBlues",
+      "msb": 32,
+      "lsb": 6,
+      "program": 12
+    },
+    {
+      "no": 109,
+      "name": "Soul",
+      "msb": 32,
+      "lsb": 6,
+      "program": 13
+    },
+    {
+      "no": 110,
+      "name": "Memphis",
+      "msb": 32,
+      "lsb": 6,
+      "program": 14
+    },
+    {
+      "no": 111,
+      "name": "Motown",
+      "msb": 32,
+      "lsb": 6,
+      "program": 15
+    },
+    {
+      "no": 112,
+      "name": "Gospel",
+      "msb": 32,
+      "lsb": 6,
+      "program": 16
+    }
+  ],
+  "World 1": [
+    {
+      "no": 113,
+      "name": "OberkrWaltz",
+      "msb": 32,
+      "lsb": 7,
+      "program": 1
+    },
+    {
+      "no": 114,
+      "name": "OberkrPolka",
+      "msb": 32,
+      "lsb": 7,
+      "program": 2
+    },
+    {
+      "no": 115,
+      "name": "Bavar.Pop1",
+      "msb": 32,
+      "lsb": 7,
+      "program": 3
+    },
+    {
+      "no": 116,
+      "name": "Bavar.Pop 2",
+      "msb": 32,
+      "lsb": 7,
+      "program": 4
+    },
+    {
+      "no": 117,
+      "name": "Party Polka",
+      "msb": 32,
+      "lsb": 7,
+      "program": 5
+    },
+    {
+      "no": 118,
+      "name": "Pop Polka",
+      "msb": 32,
+      "lsb": 7,
+      "program": 6
+    },
+    {
+      "no": 119,
+      "name": "Flipper 6/8",
+      "msb": 32,
+      "lsb": 7,
+      "program": 7
+    },
+    {
+      "no": 120,
+      "name": "Flipper 4/4",
+      "msb": 32,
+      "lsb": 7,
+      "program": 8
+    },
+    {
+      "no": 121,
+      "name": "Schlager 1",
+      "msb": 32,
+      "lsb": 7,
+      "program": 9
+    },
+    {
+      "no": 122,
+      "name": "Schlager 2",
+      "msb": 32,
+      "lsb": 7,
+      "program": 10
+    },
+    {
+      "no": 123,
+      "name": "Schlager 3",
+      "msb": 32,
+      "lsb": 7,
+      "program": 11
+    },
+    {
+      "no": 124,
+      "name": "Schlager 4",
+      "msb": 32,
+      "lsb": 7,
+      "program": 12
+    },
+    {
+      "no": 125,
+      "name": "PopSchlager",
+      "msb": 32,
+      "lsb": 7,
+      "program": 13
+    },
+    {
+      "no": 126,
+      "name": "Trucker",
+      "msb": 32,
+      "lsb": 7,
+      "program": 14
+    },
+    {
+      "no": 127,
+      "name": "Cajun",
+      "msb": 32,
+      "lsb": 7,
+      "program": 15
+    },
+    {
+      "no": 128,
+      "name": "Zydeco",
+      "msb": 32,
+      "lsb": 7,
+      "program": 16
+    }
+  ],
+  "World 2": [
+    {
+      "no": 129,
+      "name": "Bluegrass",
+      "msb": 32,
+      "lsb": 8,
+      "program": 1
+    },
+    {
+      "no": 130,
+      "name": "Country 8Bt",
+      "msb": 32,
+      "lsb": 8,
+      "program": 2
+    },
+    {
+      "no": 131,
+      "name": "Country16Bt",
+      "msb": 32,
+      "lsb": 8,
+      "program": 3
+    },
+    {
+      "no": 132,
+      "name": "CountryBeat",
+      "msb": 32,
+      "lsb": 8,
+      "program": 4
+    },
+    {
+      "no": 133,
+      "name": "Mod.Country",
+      "msb": 32,
+      "lsb": 8,
+      "program": 5
+    },
+    {
+      "no": 134,
+      "name": "CntryBoogie",
+      "msb": 32,
+      "lsb": 8,
+      "program": 6
+    },
+    {
+      "no": 135,
+      "name": "CountryShf1",
+      "msb": 32,
+      "lsb": 8,
+      "program": 7
+    },
+    {
+      "no": 136,
+      "name": "CountryShf2",
+      "msb": 32,
+      "lsb": 8,
+      "program": 8
+    },
+    {
+      "no": 137,
+      "name": "Country Bld",
+      "msb": 32,
+      "lsb": 8,
+      "program": 9
+    },
+    {
+      "no": 138,
+      "name": "Country 3/4",
+      "msb": 32,
+      "lsb": 8,
+      "program": 10
+    },
+    {
+      "no": 139,
+      "name": "Orleans",
+      "msb": 32,
+      "lsb": 8,
+      "program": 11
+    },
+    {
+      "no": 140,
+      "name": "Jig",
+      "msb": 32,
+      "lsb": 8,
+      "program": 12
+    },
+    {
+      "no": 141,
+      "name": "CelticDream",
+      "msb": 32,
+      "lsb": 8,
+      "program": 13
+    },
+    {
+      "no": 142,
+      "name": "Norteno",
+      "msb": 32,
+      "lsb": 8,
+      "program": 14
+    },
+    {
+      "no": 143,
+      "name": "Quebradita",
+      "msb": 32,
+      "lsb": 8,
+      "program": 15
+    },
+    {
+      "no": 144,
+      "name": "Tejano",
+      "msb": 32,
+      "lsb": 8,
+      "program": 16
+    }
+  ],
+  "World 3": [
+    {
+      "no": 145,
+      "name": "Hora",
+      "msb": 32,
+      "lsb": 9,
+      "program": 1
+    },
+    {
+      "no": 146,
+      "name": "Sevillana 1",
+      "msb": 32,
+      "lsb": 9,
+      "program": 2
+    },
+    {
+      "no": 147,
+      "name": "Sevillana 2",
+      "msb": 32,
+      "lsb": 9,
+      "program": 3
+    },
+    {
+      "no": 148,
+      "name": "Jota",
+      "msb": 32,
+      "lsb": 9,
+      "program": 4
+    },
+    {
+      "no": 149,
+      "name": "Copla",
+      "msb": 32,
+      "lsb": 9,
+      "program": 5
+    },
+    {
+      "no": 150,
+      "name": "Classic 3/4",
+      "msb": 32,
+      "lsb": 9,
+      "program": 6
+    },
+    {
+      "no": 151,
+      "name": "Bolero",
+      "msb": 32,
+      "lsb": 9,
+      "program": 7
+    },
+    {
+      "no": 152,
+      "name": "Minuetto",
+      "msb": 32,
+      "lsb": 9,
+      "program": 8
+    },
+    {
+      "no": 153,
+      "name": "Baroque",
+      "msb": 32,
+      "lsb": 9,
+      "program": 9
+    },
+    {
+      "no": 154,
+      "name": "New Age",
+      "msb": 32,
+      "lsb": 9,
+      "program": 10
+    },
+    {
+      "no": 155,
+      "name": "Tarantella",
+      "msb": 32,
+      "lsb": 9,
+      "program": 11
+    },
+    {
+      "no": 156,
+      "name": "Raspa",
+      "msb": 32,
+      "lsb": 9,
+      "program": 12
+    },
+    {
+      "no": 157,
+      "name": "Vahde",
+      "msb": 32,
+      "lsb": 9,
+      "program": 13
+    },
+    {
+      "no": 158,
+      "name": "Oriental",
+      "msb": 32,
+      "lsb": 9,
+      "program": 14
+    },
+    {
+      "no": 159,
+      "name": "an",
+      "msb": 32,
+      "lsb": 9,
+      "program": 15
+    },
+    {
+      "no": 160,
+      "name": "Ciftetelli",
+      "msb": 32,
+      "lsb": 9,
+      "program": 16
+    }
+  ],
+  "Latin 1": [
+    {
+      "no": 161,
+      "name": "UnplugBossa",
+      "msb": 32,
+      "lsb": 10,
+      "program": 1
+    },
+    {
+      "no": 162,
+      "name": "Basic Bossa",
+      "msb": 32,
+      "lsb": 10,
+      "program": 2
+    },
+    {
+      "no": 163,
+      "name": "L.A. Bossa",
+      "msb": 32,
+      "lsb": 10,
+      "program": 3
+    },
+    {
+      "no": 164,
+      "name": "New Bossa",
+      "msb": 32,
+      "lsb": 10,
+      "program": 4
+    },
+    {
+      "no": 165,
+      "name": "Miss Bossa",
+      "msb": 32,
+      "lsb": 10,
+      "program": 5
+    },
+    {
+      "no": 166,
+      "name": "Lite Bossa",
+      "msb": 32,
+      "lsb": 10,
+      "program": 6
+    },
+    {
+      "no": 167,
+      "name": "GrooveBossa",
+      "msb": 32,
+      "lsb": 10,
+      "program": 7
+    },
+    {
+      "no": 168,
+      "name": "DiscoChaCha",
+      "msb": 32,
+      "lsb": 10,
+      "program": 8
+    },
+    {
+      "no": 169,
+      "name": "Cha Cha Cha",
+      "msb": 32,
+      "lsb": 10,
+      "program": 9
+    },
+    {
+      "no": 170,
+      "name": "Sabor",
+      "msb": 32,
+      "lsb": 10,
+      "program": 10
+    },
+    {
+      "no": 171,
+      "name": "ChaCha Funk",
+      "msb": 32,
+      "lsb": 10,
+      "program": 11
+    },
+    {
+      "no": 172,
+      "name": "Latin Rock",
+      "msb": 32,
+      "lsb": 10,
+      "program": 12
+    },
+    {
+      "no": 173,
+      "name": "UnplugLatin",
+      "msb": 32,
+      "lsb": 10,
+      "program": 13
+    },
+    {
+      "no": 174,
+      "name": "Beguine 1",
+      "msb": 32,
+      "lsb": 10,
+      "program": 14
+    },
+    {
+      "no": 175,
+      "name": "Beguine 2",
+      "msb": 32,
+      "lsb": 10,
+      "program": 15
+    },
+    {
+      "no": 176,
+      "name": "Slow Bolero",
+      "msb": 32,
+      "lsb": 10,
+      "program": 16
+    }
+  ],
+  "Latin 2": [
+    {
+      "no": 177,
+      "name": "EnglishTango",
+      "msb": 32,
+      "lsb": 11,
+      "program": 1
+    },
+    {
+      "no": 178,
+      "name": "Orch. Tango",
+      "msb": 32,
+      "lsb": 11,
+      "program": 2
+    },
+    {
+      "no": 179,
+      "name": "Tango. it",
+      "msb": 32,
+      "lsb": 11,
+      "program": 3
+    },
+    {
+      "no": 180,
+      "name": "Habanera 1",
+      "msb": 32,
+      "lsb": 11,
+      "program": 4
+    },
+    {
+      "no": 181,
+      "name": "Habanera 2",
+      "msb": 32,
+      "lsb": 11,
+      "program": 5
+    },
+    {
+      "no": 182,
+      "name": "Mambo 1",
+      "msb": 32,
+      "lsb": 11,
+      "program": 6
+    },
+    {
+      "no": 183,
+      "name": "Mambo 2",
+      "msb": 32,
+      "lsb": 11,
+      "program": 7
+    },
+    {
+      "no": 184,
+      "name": "Salsa 1",
+      "msb": 32,
+      "lsb": 11,
+      "program": 8
+    },
+    {
+      "no": 185,
+      "name": "Salsa 2",
+      "msb": 32,
+      "lsb": 11,
+      "program": 9
+    },
+    {
+      "no": 186,
+      "name": "Mariachi",
+      "msb": 32,
+      "lsb": 11,
+      "program": 10
+    },
+    {
+      "no": 187,
+      "name": "Reggae 1",
+      "msb": 32,
+      "lsb": 11,
+      "program": 11
+    },
+    {
+      "no": 188,
+      "name": "Reggae 2",
+      "msb": 32,
+      "lsb": 11,
+      "program": 12
+    },
+    {
+      "no": 189,
+      "name": "Reggae 3",
+      "msb": 32,
+      "lsb": 11,
+      "program": 13
+    },
+    {
+      "no": 190,
+      "name": "Pasodoble 1",
+      "msb": 32,
+      "lsb": 11,
+      "program": 14
+    }
+  ]
+}
