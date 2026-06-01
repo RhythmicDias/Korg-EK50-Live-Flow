@@ -2,7 +2,7 @@
 
 # Korg EK50 Live Flow
 
-**A powerful, lightweight companion application designed to manage, visualize, and enhance live performances on the Korg EK-50 arranger keyboard.**
+**A powerful, lightweight companion application designed to manage, visualize, and enhance live performances on the Korg EK-50 arranger keyboard, also giving it the superpower "arpeggiator".**
 
 ![Version 1.0](https://img.shields.io/badge/Version-1.0-brightgreen)
 ![License MIT](https://img.shields.io/badge/License-MIT-purple)
